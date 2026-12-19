@@ -1,0 +1,12 @@
+{%- comment -%} Mostra una data AAAA-MM-DD en català: "14 de desembre de 2026". Ús: include data.html d="2026-12-14" curta=true {%- endcomment -%}
+{%- assign p = include.d | split: "-" -%}
+{%- assign mesos = "gener,febrer,març,abril,maig,juny,juliol,agost,setembre,octubre,novembre,desembre" | split: "," -%}
+{%- assign curts = "gen.,febr.,març,abr.,maig,juny,jul.,ag.,set.,oct.,nov.,des." | split: "," -%}
+{%- assign i = p[1] | plus: 0 | minus: 1 -%}
+{%- assign dia = p[2] | plus: 0 -%}
+{%- if include.curta -%}{{ dia }} {{ curts[i] }} {{ p[0] }}
+{%- else -%}
+{%- assign m = mesos[i] -%}
+{%- assign inicial = m | slice: 0 -%}
+{%- if inicial == "a" or inicial == "o" -%}{{ dia }} d'{{ m }} de {{ p[0] }}{%- else -%}{{ dia }} de {{ m }} de {{ p[0] }}{%- endif -%}
+{%- endif -%}

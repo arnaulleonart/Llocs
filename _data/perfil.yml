@@ -1,0 +1,65 @@
+# ─────────────────────────────────────────────────────────────
+# DADES PERSONALS I TEXTOS DE PRESENTACIÓ
+# Canvieu qualsevol text d'aquest fitxer i la web s'actualitzarà sola.
+# ─────────────────────────────────────────────────────────────
+
+nom: Arnau Lleonart i Fernàndez
+ofici: Periodista
+ciutat: Barcelona
+
+# Frase gran de la portada
+lema: Explico la política i la societat dels Països Catalans, i com ens les expliquen els mitjans.
+
+# Frase petita sota el lema
+subtitol: Redactor de VilaWeb d'ençà del 2017. Reportatges, entrevistes, cobertura en directe i periodisme de dades.
+
+# Tres xifres o fets destacats sota la presentació
+fets:
+  - titol: Redactor
+    text: A VilaWeb d'ençà de l'octubre del 2017, sobretot en política, societat i mitjans.
+  - titol: Periodisme i IA
+    text: Responsable d'integrar la intel·ligència artificial a la redacció de VilaWeb, com a eina de recerca i de narració.
+  - titol: Grup Barnils
+    text: Co-president del Grup de Periodistes Ramon Barnils.
+
+# Text de la secció "Sobre mi" (cada guió és un paràgraf)
+bio:
+  - Sóc periodista i treballo a la redacció de VilaWeb d'ençà de la tardor del 2017. Hi escric de tot, però sobretot de política, societat, mitjans de comunicació i tecnologia.
+  - He seguit de prop l'independentisme i la repressió posterior a l'1-O, des de les detencions de les protestes contra la sentència fins a l'únic judici per la violència policíaca d'aquell dia. També he explicat pas a pas la batalla per l'oficialitat del català a la Unió Europea i la transformació de TV3 en 3Cat.
+  - A VilaWeb sóc el responsable d'integrar la intel·ligència artificial a la redacció, com a eina de recerca i com a nova manera d'explicar històries amb dades, mapes i formats multimèdia.
+  - Sóc co-president del Grup de Periodistes Ramon Barnils. Entre el 2018 i el 2024 vaig escriure articles d'opinió sobre el tractament mediàtic a Mèdia.cat.
+
+trajectoria:
+  - mitja: VilaWeb
+    carrec: Redactor i responsable de la integració de la IA
+    periode: 2017 – actualitat
+  - mitja: Mèdia.cat
+    carrec: Articles d'opinió sobre tractament mediàtic
+    periode: 2018 – 2024
+  - mitja: TOT Cerdanyola
+    carrec: Redactor i columnista
+    periode: 2017
+  - mitja: Acció Política (TV3)
+    carrec: Redactor en pràctiques
+    periode: 2017
+
+formacio:
+  - titol: Grau de Periodisme
+    centre: Universitat Autònoma de Barcelona. Menció en periodisme polític i econòmic.
+    periode: 2013 – 2017
+  - titol: IA aplicada a projectes de comunicació
+    centre: Universitat Ramon Llull i Lavínia
+    periode: 2025
+  - titol: Tallers de ràdio
+    centre: Amb Jordi Armenteras, Laura Rosel i Xavi Bundó
+    periode: 2014 – 2018
+
+idiomes: Català i castellà (maternes), anglès (C1) i francès (B2).
+
+# Contacte (deixeu buit el que no vulgueu mostrar)
+correu: arnaulleonart@gmail.com
+x: lleo_nart
+linkedin: arnaulleonart
+
+# Enllaç a la pàgina d'autor de VilaWeb
+vilaweb_autor: https://www.vilaweb.cat/autors/arnau-lleonart/

@@ -1,0 +1,64 @@
+# ─────────────────────────────────────────────────────────────
+# ENTREVISTES
+# persona, qui (descripció breu), cita (frase destacada), url i data.
+# ─────────────────────────────────────────────────────────────
+
+- persona: "Roger Español"
+  qui: "va perdre un ull per una bala de goma l'1-O"
+  cita: "Al judici em bullia la sang"
+  url: https://www.vilaweb.cat/noticies/roger-espanol-al-judici-em-bullia-la-sang/
+  data: 2026-10-03
+
+- persona: "Carme Trilla"
+  qui: "economista especialista en habitatge"
+  cita: "Demostrar que un pis és buit pot implicar-ne l'expropiació"
+  url: https://www.vilaweb.cat/noticies/carme-trilla-entrevista-lloguers-expropiacio/
+  data: 2024-09-28
+
+- persona: "Simona Levi"
+  qui: "activista digital"
+  cita: "Les institucions cometen un lliberticidi quan denigren drets en l'àmbit digital"
+  url: https://www.vilaweb.cat/noticies/entrevista-simona-levi-sobirania-digital-democracia/
+  data: 2024-09-01
+
+- persona: "Frédéric Martel"
+  qui: "periodista, autor de ‘Sodoma’"
+  cita: "Com més homòfob és un cardenal, més possibilitats té de ser homosexual"
+  url: https://www.vilaweb.cat/noticies/frederic-martel-homosexualitat-vatica-papa-francesc/
+  data: 2025-05-04
+
+- persona: "Laure Vega"
+  qui: "candidata de la CUP a Barcelona"
+  cita: "Que el PSC continuï al govern de Barcelona no és responsable"
+  url: https://www.vilaweb.cat/noticies/laure-vega-no-es-responsable-que-el-psc-continui-al-govern-de-barcelona/
+  data: 2026-09-26
+
+- persona: "Jordi Isanta"
+  qui: "germà de Josep Maria Isanta"
+  cita: "Va ser violència gratuïta; n'apallissaven un, i després el següent"
+  url: https://www.vilaweb.cat/noticies/jordi-isanta-patum-berga-entrevista/
+  data: 2025-05-24
+
+- persona: "Oriol Nolis"
+  qui: "director de la 2Cat"
+  cita: "Que Candela Peña vulgui parlar català és una metàfora del que volem que sigui la 2Cat"
+  url: https://www.vilaweb.cat/noticies/oriol-nolis-2cat-entrevista/
+  data: 2025-10-30
+
+- persona: "Joan Becat"
+  qui: "geògraf de la Universitat de Perpinyà"
+  cita: "Si els dos terços de la població que volen aprendre català poden fer-ho, en dotze anys podem girar la truita"
+  url: https://www.vilaweb.cat/noticies/joan-becat-catalunya-nord-entrevista/
+  data: 2026-08-20
+
+- persona: "Armand de Fluvià"
+  qui: "pioner de l'alliberament gai"
+  cita: "Fundava convents gais per on anava, sóc com una santa Teresa"
+  url: https://www.vilaweb.cat/noticies/armand-de-fluvia-entrevista/
+  data: 2021-06-14
+
+- persona: "Joan Amorós"
+  qui: "president de FERRMED"
+  cita: "Els problemes de Rodalia ja hi eren"
+  url: https://www.vilaweb.cat/noticies/joan-amoros-ferrmed-rodalia-entrevista/
+  data: 2026-02-13

@@ -1,0 +1,180 @@
+---
+layout: default
+classe: portada
+---
+{%- assign perfil = site.data.perfil -%}
+{%- assign arxiu = site.data.arxiu -%}
+
+<section class="presentacio contenidor" aria-labelledby="lema">
+  <div class="presentacio__text">
+    <p class="etiqueta">{{ perfil.ofici }} · {{ perfil.ciutat }}</p>
+    <h1 id="lema" class="presentacio__lema">{{ perfil.lema }}</h1>
+    <p class="presentacio__subtitol">{{ perfil.subtitol }}</p>
+    <p class="presentacio__accions">
+      <a class="boto" href="#destacats">Llegiu els articles destacats</a>
+      <a class="enllac-fletxa" href="#contacte">Contacte <span aria-hidden="true">→</span></a>
+    </p>
+  </div>
+  <figure class="presentacio__foto">
+    <img src="{{ '/assets/img/arnau-lleonart-retrat.jpg' | relative_url }}" width="640" height="800" alt="Retrat d'{{ perfil.nom }}">
+  </figure>
+</section>
+
+<section class="fets contenidor" aria-label="En resum">
+  <ol class="fets__llista">
+    {%- for f in perfil.fets %}
+    <li>
+      <span class="fets__num">{{ forloop.index | prepend: '0' }}</span>
+      <h2 class="fets__titol">{{ f.titol }}</h2>
+      <p>{{ f.text }}</p>
+    </li>
+    {%- endfor %}
+    <li>
+      <span class="fets__num">0{{ perfil.fets.size | plus: 1 }}</span>
+      <h2 class="fets__titol">{% include xifra.html n=arxiu.size %} articles</h2>
+      <p>Publicats a VilaWeb entre el {{ arxiu.last.data | slice: 0, 4 }} i el {{ arxiu.first.data | slice: 0, 4 }}. <a href="{{ '/arxiu/' | relative_url }}">Vegeu l'arxiu complet</a>.</p>
+    </li>
+  </ol>
+</section>
+
+<section id="destacats" class="seccio contenidor" aria-labelledby="t-destacats">
+  <header class="seccio__cap">
+    <h2 id="t-destacats" class="seccio__titol">Articles destacats</h2>
+    <p class="seccio__intro">Una tria de reportatges, investigacions i peces de dades publicades a VilaWeb.</p>
+  </header>
+
+  {%- assign principal = site.data.destacats | first -%}
+  <article class="principal">
+    <a class="principal__enllac" href="{{ principal.url }}" target="_blank" rel="noopener">
+      {% if principal.imatge %}<figure class="principal__imatge"><img src="{{ principal.imatge }}" alt="" loading="lazy" referrerpolicy="no-referrer"></figure>{% endif %}
+      <div class="principal__text">
+        <p class="meta"><span class="genere">{{ principal.genere }}</span> <span class="punt" aria-hidden="true">·</span> VilaWeb <span class="punt" aria-hidden="true">·</span> <time datetime="{{ principal.data }}">{% include data.html d=principal.data %}</time></p>
+        <h3 class="principal__titol">{{ principal.titol }}</h3>
+        <p class="principal__entradeta">{{ principal.entradeta }}</p>
+        <span class="enllac-fletxa">Llegiu-lo a VilaWeb <span aria-hidden="true">↗</span></span>
+      </div>
+    </a>
+  </article>
+
+  <div class="graella">
+    {%- for a in site.data.destacats offset: 1 %}
+    <article class="targeta">
+      <a href="{{ a.url }}" target="_blank" rel="noopener">
+        {% if a.imatge %}<figure class="targeta__imatge"><img src="{{ a.imatge }}" alt="" loading="lazy" referrerpolicy="no-referrer"></figure>{% endif %}
+        <p class="meta"><span class="genere">{{ a.genere }}</span> <span class="punt" aria-hidden="true">·</span> <time datetime="{{ a.data }}">{% include data.html d=a.data curta=true %}</time></p>
+        <h3 class="targeta__titol">{{ a.titol }}</h3>
+        {% if a.entradeta %}<p class="targeta__entradeta">{{ a.entradeta }}</p>{% endif %}
+      </a>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section id="cobertures" class="seccio seccio--fosca" aria-labelledby="t-cobertures">
+  <div class="contenidor">
+    <header class="seccio__cap">
+      <h2 id="t-cobertures" class="seccio__titol">Cobertures</h2>
+      <p class="seccio__intro">Temes que he seguit de manera continuada, de vegades durant anys.</p>
+    </header>
+    <ol class="cobertures">
+      {%- for c in site.data.cobertures %}
+      <li class="cobertura">
+        <div class="cobertura__cap">
+          <span class="cobertura__num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+          <div>
+            <h3 class="cobertura__titol">{{ c.titol }}</h3>
+            <p class="cobertura__periode">{{ c.periode }}</p>
+          </div>
+        </div>
+        <p class="cobertura__descripcio">{{ c.descripcio }}</p>
+        <ul class="cobertura__articles">
+          {%- for a in c.articles %}
+          <li><a href="{{ a.url }}" target="_blank" rel="noopener"><span class="cobertura__art">{{ a.titol }}</span> <time datetime="{{ a.data }}">{% include data.html d=a.data curta=true %}</time></a></li>
+          {%- endfor %}
+        </ul>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section id="entrevistes" class="seccio contenidor" aria-labelledby="t-entrevistes">
+  <header class="seccio__cap">
+    <h2 id="t-entrevistes" class="seccio__titol">Entrevistes</h2>
+    <p class="seccio__intro">Converses amb protagonistes de la política, la cultura i els moviments socials.</p>
+  </header>
+  <ul class="entrevistes">
+    {%- for e in site.data.entrevistes %}
+    <li class="entrevista">
+      <a href="{{ e.url }}" target="_blank" rel="noopener">
+        <blockquote class="entrevista__cita">«{{ e.cita }}»</blockquote>
+        <p class="entrevista__persona"><strong>{{ e.persona }}</strong>{% if e.qui %}, {{ e.qui }}{% endif %}</p>
+        <p class="meta"><time datetime="{{ e.data }}">{% include data.html d=e.data %}</time></p>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section id="recents" class="seccio contenidor" aria-labelledby="t-recents">
+  <header class="seccio__cap seccio__cap--fila">
+    <h2 id="t-recents" class="seccio__titol">Darrers articles</h2>
+    <a class="enllac-fletxa" href="{{ '/arxiu/' | relative_url }}">Arxiu complet <span aria-hidden="true">→</span></a>
+  </header>
+  <ol class="llista-articles">
+    {%- for a in arxiu limit: 8 %}
+    <li>
+      <a href="{{ a.url }}" target="_blank" rel="noopener">
+        <time datetime="{{ a.data }}">{% include data.html d=a.data curta=true %}</time>
+        <span class="llista-articles__titol">{{ a.titol }}</span>
+        <span class="llista-articles__fletxa" aria-hidden="true">↗</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section id="sobre-mi" class="seccio seccio--clara" aria-labelledby="t-sobre">
+  <div class="contenidor sobre">
+    <figure class="sobre__foto">
+      <img src="{{ '/assets/img/arnau-lleonart.jpg' | relative_url }}" srcset="{{ '/assets/img/arnau-lleonart-480.jpg' | relative_url }} 480w, {{ '/assets/img/arnau-lleonart.jpg' | relative_url }} 800w" sizes="(max-width: 800px) 100vw, 360px" width="800" height="1000" alt="{{ perfil.nom }} en un carrer de Barcelona">
+    </figure>
+    <div class="sobre__text">
+      <h2 id="t-sobre" class="seccio__titol">Sobre mi</h2>
+      {%- for p in perfil.bio %}
+      <p>{{ p }}</p>
+      {%- endfor %}
+
+      <div class="sobre__columnes">
+        <div>
+          <h3 class="etiqueta">Trajectòria</h3>
+          <dl class="cronologia">
+            {%- for t in perfil.trajectoria %}
+            <div><dt>{{ t.periode }}</dt><dd><strong>{{ t.mitja }}</strong> {{ t.carrec }}</dd></div>
+            {%- endfor %}
+          </dl>
+        </div>
+        <div>
+          <h3 class="etiqueta">Formació</h3>
+          <dl class="cronologia">
+            {%- for t in perfil.formacio %}
+            <div><dt>{{ t.periode }}</dt><dd><strong>{{ t.titol }}</strong> {{ t.centre }}</dd></div>
+            {%- endfor %}
+          </dl>
+          {% if perfil.idiomes %}<h3 class="etiqueta">Idiomes</h3><p class="sobre__idiomes">{{ perfil.idiomes }}</p>{% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contacte" class="seccio contenidor contacte" aria-labelledby="t-contacte">
+  <h2 id="t-contacte" class="etiqueta">Contacte</h2>
+  <p class="contacte__frase">Per a encàrrecs, col·laboracions o propostes, escriviu-me.</p>
+  {% if perfil.correu %}<p><a class="contacte__correu" href="mailto:{{ perfil.correu }}">{{ perfil.correu }}</a></p>{% endif %}
+  <ul class="contacte__xarxes">
+    {% if perfil.x %}<li><a href="https://x.com/{{ perfil.x }}" rel="me noopener" target="_blank">X · @{{ perfil.x }}</a></li>{% endif %}
+    {% if perfil.linkedin %}<li><a href="https://www.linkedin.com/in/{{ perfil.linkedin }}" rel="me noopener" target="_blank">LinkedIn</a></li>{% endif %}
+    <li><a href="{{ perfil.vilaweb_autor }}" rel="noopener" target="_blank">Pàgina d'autor a VilaWeb</a></li>
+  </ul>
+</section>

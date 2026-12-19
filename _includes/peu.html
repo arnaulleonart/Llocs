@@ -1,0 +1,13 @@
+{%- assign perfil = site.data.perfil -%}
+<footer class="peu">
+  <div class="contenidor peu__fila">
+    <p class="peu__nom">{{ perfil.nom }}</p>
+    <ul class="peu__enllacos">
+      {% if perfil.correu %}<li><a href="mailto:{{ perfil.correu }}">Correu</a></li>{% endif %}
+      {% if perfil.x %}<li><a href="https://x.com/{{ perfil.x }}" rel="me noopener" target="_blank">X</a></li>{% endif %}
+      {% if perfil.linkedin %}<li><a href="https://www.linkedin.com/in/{{ perfil.linkedin }}" rel="me noopener" target="_blank">LinkedIn</a></li>{% endif %}
+      <li><a href="{{ perfil.vilaweb_autor }}" rel="noopener" target="_blank">VilaWeb</a></li>
+    </ul>
+    <p class="peu__nota">© {{ site.time | date: '%Y' }} {{ perfil.nom }}. Els articles enllaçats són publicats a VilaWeb.</p>
+  </div>
+</footer>

@@ -1,0 +1,60 @@
+# Publica la web a GitHub Pages.
+# - Cada vegada que es desa un canvi a la branca principal.
+# - Cada dia a les 6.17 (UTC), després d'actualitzar l'arxiu d'articles de VilaWeb.
+# - A mà, des de la pestanya "Actions" > "Publica la web" > "Run workflow".
+name: Publica la web
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  construeix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Actualitza l'arxiu d'articles de VilaWeb
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python3 scripts/actualitza_arxiu.py
+
+      - name: Desa l'arxiu si hi ha articles nous
+        if: github.event_name != 'push'
+        run: |
+          if ! git diff --quiet -- _data/arxiu.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add _data/arxiu.json
+            git commit -m "Actualitza l'arxiu d'articles"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - uses: actions/upload-pages-artifact@v3
+
+  publica:
+    needs: construeix
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

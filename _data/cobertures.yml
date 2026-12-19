@@ -1,0 +1,130 @@
+# ─────────────────────────────────────────────────────────────
+# COBERTURES
+# Temes seguits de manera continuada. Cada cobertura té un títol, el període,
+# una descripció breu i una llista d'articles (títol, url i data).
+# ─────────────────────────────────────────────────────────────
+
+- titol: "El judici de Roger Español"
+  periode: "2026"
+  descripcio: "Vaig seguir sessió a sessió l'únic judici per la violència policíaca de l'1-O, contra els agents que van buidar un ull a Roger Español, fins a la sentència que els salva per l'amnistia."
+  articles:
+    - titol: "Arriba l'únic judici per la violència policíaca del Primer d'Octubre"
+      url: https://www.vilaweb.cat/noticies/arriba-lunic-judici-per-la-violencia-policiaca-del-primer-doctubre/
+      data: 2026-09-13
+    - titol: "Roger Español, cara a cara amb l’escopeter que li va buidar l’ull: “Fou una represàlia”"
+      url: https://www.vilaweb.cat/noticies/roger-espanol-judici-ull/
+      data: 2026-09-16
+    - titol: "El tret directe al pit esquivat l'últim segon just després del de Roger Español"
+      url: https://www.vilaweb.cat/noticies/el-tret-directe-al-pit-esquivat-a-ultim-segon-just-despres-del-de-roger-espanol/
+      data: 2026-09-18
+    - titol: "Els advocats en el judici de Roger Español s’han de traduir a si mateixos al castellà per incompetència de la intèrpret"
+      url: https://www.vilaweb.cat/noticies/traductora-judici-roger-espanol/
+      data: 2026-09-17
+    - titol: "El tribunal creu que l'escopeter que va disparar a Roger Español no ho podia fer, però el salva per l'amnistia"
+      url: https://www.vilaweb.cat/noticies/sentencia-roger-espanol-analisi/
+      data: 2026-12-04
+
+- titol: "L'oficialitat del català a la UE"
+  periode: "2023 – 2026"
+  descripcio: "Tres anys de negociacions a Brussel·les, des de la promesa del govern espanyol fins a l'encallament: qui hi posava traves, per què i què hi havia en joc."
+  articles:
+    - titol: "Els forats negres de la UE pels quals es pot perdre l’oficialitat del català"
+      url: https://www.vilaweb.cat/noticies/forats-negres-oficialitat-catala-ue/
+      data: 2023-10-29
+    - titol: "Així maniobra la Generalitat perquè el català sigui oficial a la UE"
+      url: https://www.vilaweb.cat/noticies/generalitat-catala-oficial-ue/
+      data: 2023-10-20
+    - titol: "L'oficialitat del català a la UE s'encalla amb els tractats i el precedent del 2005"
+      url: https://www.vilaweb.cat/noticies/oficialitat-catala-ue-dos-anys/
+      data: 2025-08-15
+    - titol: "Espanya no ha posat cap trava a Montenegro d’ençà que va lligar l’ampliació de la UE al català"
+      url: https://www.vilaweb.cat/noticies/espanya-no-ha-posat-cap-trava-a-montenegro-des-que-va-lligar-lampliacio-de-la-ue-al-catala/
+      data: 2026-11-13
+    - titol: "S'acaba el camí de l'oficialitat del català a la Unió Europea"
+      url: https://www.vilaweb.cat/noticies/acaba-cami-oficialitat-catala-unio-europea/
+      data: 2026-12-14
+
+- titol: "De TV3 a 3Cat"
+  periode: "2019 – 2026"
+  descripcio: "La transformació de la televisió pública: l'abandó del públic juvenil, la crisi del Super3 i el debat sobre la identitat de \"la nostra\" en l'era de les plataformes."
+  articles:
+    - titol: "Set anys sense el 3XL: Una generació d'adolescents orfes de televisió en català"
+      url: https://www.vilaweb.cat/noticies/continguts-juvenils-catala/
+      data: 2019-11-15
+    - titol: "TV3 ha oblidat un dels seus mandats fundacionals, la promoció del català?"
+      url: https://www.vilaweb.cat/noticies/tv3-mandat-promoure-catala-quaranta-anys/
+      data: 2024-01-18
+    - titol: "De TV3 a 3Cat: el desdibuixament de \"la nostra\" troba resistències"
+      url: https://www.vilaweb.cat/noticies/tv3-3cat-desdibuix-resistencies/
+      data: 2025-10-01
+    - titol: "La destitució de les responsables del SX3 fa aflorar el debat de fons del canal infantil"
+      url: https://www.vilaweb.cat/noticies/destitucio-sx3-super3-laia-servera-vanesa-hernandez-muntsa-tarres/
+      data: 2026-02-04
+
+- titol: "Repressió i drets després de l'1-O"
+  periode: "2019 – 2026"
+  descripcio: "Les detencions de les protestes contra la sentència, els exiliats del Tsunami, l'aplicació de l'amnistia als policies i la persecució al mateix periodisme."
+  articles:
+    - titol: "Vint-i-vuit joves empresonats: radiografia d'unes detencions irregulars"
+      url: https://www.vilaweb.cat/noticies/28-detinguts-preso-provisional-resposta-sentencia/
+      data: 2019-10-25
+    - titol: "Robert Llach, empresonat sense saber per què"
+      url: https://www.vilaweb.cat/noticies/robert-llach-empresonat-puig-basses-girona-sentencia/
+      data: 2019-12-04
+    - titol: "Un cas de brutalitat policíaca amnistiada: l'agressió a una jove a l'aeroport"
+      url: https://www.vilaweb.cat/noticies/amnistia-agressio-policia-aeroport-iridia/
+      data: 2025-04-10
+    - titol: "L'Agència Espanyola de Protecció de Dades persegueix VilaWeb per haver informat sobre els policies infiltrats i pretén multar el diari"
+      url: https://www.vilaweb.cat/noticies/agencia-espanyola-proteccio-dades-multar-vilaweb-policies-infiltrats/
+      data: 2026-07-29
+
+- titol: "Intel·ligència artificial"
+  periode: "2025 – 2026"
+  descripcio: "Com la IA canvia la manera d'informar-se, de curar-se i de fer política, i què vol dir per a una llengua com el català."
+  articles:
+    - titol: "La IA parla en llengua catalana, però pensa realment en català?"
+      url: https://www.vilaweb.cat/noticies/ia-pensa-catala-accent-obert/
+      data: 2026-02-19
+    - titol: "Què passa quan la intel·ligència artificial es converteix en el metge de capçalera?"
+      url: https://www.vilaweb.cat/noticies/intelligencia-artificial-metge-capcalera-salut/
+      data: 2026-01-19
+    - titol: "Són confidencials les vostres converses amb ChatGPT?"
+      url: https://www.vilaweb.cat/noticies/chatgpt-confidencialitat-converses/
+      data: 2025-08-08
+    - titol: "Així funciona Meta AI, la intel·ligència artificial que entra en els vostres grups de WhatsApp"
+      url: https://www.vilaweb.cat/noticies/meta-ai-intelligencia-artificial-whatsapp/
+      data: 2025-03-24
+
+- titol: "Dades i mapes"
+  periode: "2024 – 2026"
+  descripcio: "Peces construïdes a partir de dades públiques per explicar fenòmens complexos: del vot carrer a carrer a les causes d'una vaga general."
+  articles:
+    - titol: "[MAPA] Què voten els vostres veïns? Descobriu el mapa electoral dels Països Catalans, carrer a carrer"
+      url: https://www.vilaweb.cat/noticies/mapa-veins-eleccions-espanyoles-2026-votar/
+      data: 2026-11-30
+    - titol: "Les dades que expliquen la vaga general: lloguers desorbitats i sous insuficients"
+      url: https://www.vilaweb.cat/noticies/vaga-general-habitatge-11-n/
+      data: 2026-11-10
+    - titol: "La calor va causar més de 2.000 morts als Països Catalans i vora 63.000 a Europa el 2024"
+      url: https://www.vilaweb.cat/noticies/calor-2024-morts-paisos-catalans-europa/
+      data: 2025-09-22
+    - titol: "El mapa de les dessalinitzadores d'aigua dels Països Catalans"
+      url: https://www.vilaweb.cat/noticies/dessalinitzadores-aigua-paisos-catalans-catalunya-pais-valencia-catalunya-nord-mallorca-menorca-eivissa-formentera/
+      data: 2024-02-08
+
+- titol: "L'independentisme i l'esquerra"
+  periode: "2023 – 2026"
+  descripcio: "La refundació de la CUP, la renovació de l'ANC i el mapa dels nous projectes independentistes fora del parlament."
+  articles:
+    - titol: "Cap a on va la CUP? La refundació del partit obre debats pendents de fa anys"
+      url: https://www.vilaweb.cat/noticies/refundacio-cup-proces-garbi-debats/
+      data: 2023-11-27
+    - titol: "Qui és i d'on ve la futura direcció de la CUP?"
+      url: https://www.vilaweb.cat/noticies/qui-es-i-don-ve-futura-direccio-de-cup-secretariat-nacional/
+      data: 2024-10-04
+    - titol: "El mapa de l’independentisme extraparlamentari"
+      url: https://www.vilaweb.cat/noticies/mapa-independentisme-extraparlamentari/
+      data: 2025-06-07
+    - titol: "Tenien menys de deu anys l'1-O. Ara volen rejovenir l'ANC"
+      url: https://www.vilaweb.cat/noticies/assemblea-joves-catalunya-anc-juvenil/
+      data: 2026-04-05

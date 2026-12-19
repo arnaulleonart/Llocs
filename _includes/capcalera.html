@@ -1,0 +1,14 @@
+{%- assign perfil = site.data.perfil -%}
+<header class="capcalera">
+  <div class="contenidor capcalera__fila">
+    <a class="marca" href="{{ '/' | relative_url }}">{{ perfil.nom }}</a>
+    <nav class="menu" aria-label="Navegació principal">
+      <a href="{{ '/#destacats' | relative_url }}">Destacats</a>
+      <a href="{{ '/#cobertures' | relative_url }}">Cobertures</a>
+      <a href="{{ '/#entrevistes' | relative_url }}">Entrevistes</a>
+      <a href="{{ '/arxiu/' | relative_url }}"{% if page.url == '/arxiu/' %} aria-current="page"{% endif %}>Arxiu</a>
+      <a href="{{ '/#sobre-mi' | relative_url }}">Sobre mi</a>
+      <a class="menu__contacte" href="{{ '/#contacte' | relative_url }}">Contacte</a>
+    </nav>
+  </div>
+</header>

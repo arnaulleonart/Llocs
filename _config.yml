@@ -1,0 +1,30 @@
+# Configuració general de la web.
+# Adreça pública de la web.
+title: Arnau Lleonart i Fernàndez
+description: Periodista especialitzat en política i societat. Redactor de VilaWeb d'ençà del 2017.
+lang: ca_ES
+locale: ca_ES
+url: "https://lleonart.cat"
+baseurl: ""
+image: /assets/img/compartir.jpg
+twitter:
+  username: lleo_nart
+social:
+  name: Arnau Lleonart i Fernàndez
+  links:
+    - https://x.com/lleo_nart
+    - https://www.linkedin.com/in/arnaulleonart
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - scripts
+  - README.md
+  - COM-ACTUALITZAR.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github

@@ -1,0 +1,75 @@
+# ─────────────────────────────────────────────────────────────
+# ARTICLES DESTACATS
+# El primer de la llista surt en gran a la portada. L'ordre del fitxer és l'ordre de la web.
+# Gèneres: Reportatge, Investigació, Dades, Anàlisi, Exclusiva, Perfil, Crònica...
+# ─────────────────────────────────────────────────────────────
+
+- titol: "Un huracà de violència a la Patum: vint anys de l'assassinat de l'Isanta"
+  url: https://www.vilaweb.cat/noticies/vint-anys-assassinat-isanta-patum/
+  data: 2025-05-28
+  genere: Reportatge
+  entradeta: "VilaWeb ha reconstruït la nit tràgica de Patum del 2005, que va acabar amb un mort, tres intents d'homicidi i dotze ferits, però també la polèmica intensa pel paper dels Mossos d'Esquadra"
+  imatge: https://imatges.vilaweb.cat/nacional/wp-content/uploads/2025/05/isanta_476-21205947-1024x682.jpg
+
+- titol: "Entitats vinculades a CCOO, UGT, Foment i PIMEC han rebut 70 milions d'euros d'un organisme públic sota la seva direcció"
+  url: https://www.vilaweb.cat/noticies/subvencions-consorci-formacio-continua-ccoo-ugt-foment-pimec/
+  data: 2026-04-15
+  genere: Investigació
+  entradeta: "Una investigació de VilaWeb ha trobat que el conflicte d'interessos al Consorci de Formació Contínua assenyalat per la Sindicatura de Comptes fa anys que dura"
+  imatge: https://imatges.vilaweb.cat/nacional/wp-content/uploads/2026/04/consorci_formacio_continua_260415_10032-15115619-1024x682.jpg
+
+- titol: "La IA entra en la campanya en forma de propaganda i recomanacions orientades"
+  url: https://www.vilaweb.cat/noticies/la-ia-entra-en-campanya-en-forma-de-propaganda-i-recomanacions-orientades/
+  data: 2026-11-18
+  genere: Reportatge
+  entradeta: "El PP és el partit que més la fa servir i el que més recomanen els xatbots"
+  imatge: https://imatges.vilaweb.cat/nacional/wp-content/uploads/2026/11/Fotos-VilaWeb-4-18182042-1024x683.png
+
+- titol: "Sota les botes de l'odi: el relat de l'assassinat neonazi de Sonia Rescalvo"
+  url: https://www.vilaweb.cat/noticies/sonia-rescalvo-trans-sota-les-botes-odi/
+  data: 2021-10-05
+  genere: Reportatge
+  entradeta: "VilaWeb reconstrueix la nit tràgica del 6 d'octubre de 1991, quan un grup de nazis va assassinar una dona trans i va ferir greument dues persones més, a partir del relat judicial de la sentència i veus implicades en la investigació"
+  imatge: https://imatges.vilaweb.cat/nacional/wp-content/uploads/2021/09/20210930sonia019-30155015-1024x683.jpg
+
+- titol: "Vint anys després, així han crescut els primers fills de dues mares o dos pares"
+  url: https://www.vilaweb.cat/noticies/vint-anys-adopcio-homosexual-dos-pares-dues-mares-families-homoparentals/
+  data: 2025-07-02
+  genere: Reportatge
+  entradeta: "L’Alba, en Vladislav i la Mila són tres dels joves que van formar part de la primera generació d'infants que van créixer en famílies homoparentals"
+  imatge: https://imatges.vilaweb.cat/nacional/wp-content/uploads/2025/07/adopcio_homosexual_020725_009-02142728-1024x682.jpg
+
+- titol: "Així és com 3Cat ha recuperat el públic que havia girat l'esquena a TV3"
+  url: https://www.vilaweb.cat/noticies/dades-3cat-recuperat-public-tv3/
+  data: 2025-12-05
+  genere: Dades
+  entradeta: "La llibertat creativa de la plataforma 3Cat en comparació amb les cotilles de la televisió lineal ha reenganxat els menors de 45 anys, que ja són el 43% dels usuaris"
+  imatge: https://imatges.vilaweb.cat/nacional/wp-content/uploads/2025/12/crims-3cat-03170956-1024x683.png
+
+- titol: "Una setmana de desgavell ferroviari que despulla la manca d'autoritat del govern"
+  url: https://www.vilaweb.cat/noticies/setmana-desgavell-ferroviari-rodalia-manca-autoritat-govern/
+  data: 2026-01-27
+  genere: Anàlisi
+  entradeta: "La distància entre allò que deia el govern i els fets ha dibuixat un executiu sense capacitat real de comandar i a remolc dels esdeveniments"
+  imatge: https://imatges.vilaweb.cat/nacional/wp-content/uploads/2026/01/1ec404ca-a9f4-42c4-a64e-0ed6c8332f29-1024x683.jpg
+
+- titol: "ADIF va ordenar el tancament de la web que informava de les limitacions de velocitat als trens"
+  url: https://www.vilaweb.cat/noticies/dignitat-vies-blocatge-web-limitacions-velocitat/
+  data: 2026-03-06
+  genere: Exclusiva
+  entradeta: "La pàgina web informava de les limitacions de velocitat temporal gràcies a filtracions dels treballadors ferroviaris"
+  imatge: https://imatges.vilaweb.cat/nacional/wp-content/uploads/2026/01/renfe_rodalies_260126_7115-26150628-1024x682.jpg
+
+- titol: "Míriam González, l'Albert Rivera 2.0 que apareix a tots els mitjans"
+  url: https://www.vilaweb.cat/noticies/miriam-gonzalez-lalbert-rivera-2-0-que-apareix-a-tots-els-mitjans/
+  data: 2026-10-21
+  genere: Perfil
+  entradeta: "El seu partit, Democràcia 21, ha rebut el suport de les restes de Ciutadans per a oferir una proposta electoral reformista i \"liberal\""
+  imatge: https://imatges.vilaweb.cat/nacional/wp-content/uploads/2026/10/Miriam-Gonzalez-Democracia-21-20125437-1024x683.jpg
+
+- titol: "Així és com García-Castellón ha empès l’independentisme a un nou exili"
+  url: https://www.vilaweb.cat/noticies/garcia-castellon-nou-exili-suissa-tsunami/
+  data: 2024-04-11
+  genere: Reportatge
+  entradeta: "Aquests darrers mesos, Ruben Wagensberg, Oleguer Serra, Jesús Rodríguez i Josep Campmajó, encausats per terrorisme en el cas del Tsunami Democràtic, han hagut de refugiar-se a Suïssa"
+  imatge: https://imatges.vilaweb.cat/nacional/wp-content/uploads/2024/02/113988b5a89b2601cd572f42ec6857219aaa3854w-22171330-1024x684.jpg

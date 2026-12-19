@@ -1,0 +1,51 @@
+---
+layout: default
+title: Arxiu d'articles
+description: Tots els articles d'Arnau Lleonart i Fernàndez publicats a VilaWeb, ordenats per any i amb cercador.
+permalink: /arxiu/
+classe: pagina-arxiu
+scripts:
+  - /assets/js/arxiu.js
+---
+{%- assign arxiu = site.data.arxiu -%}
+{%- assign anys = arxiu | group_by_exp: "a", "a.data | slice: 0, 4" -%}
+
+<section class="contenidor arxiu">
+  <header class="arxiu__cap">
+    <p class="etiqueta">Arxiu</p>
+    <h1 class="arxiu__titol">Tots els articles</h1>
+    <p class="arxiu__intro">{% include xifra.html n=arxiu.size %} articles publicats a VilaWeb d'ençà del {{ arxiu.last.data | slice: 0, 4 }}. La llista s'actualitza automàticament cada dia.</p>
+  </header>
+
+  <div class="filtres" role="search">
+    <label class="cerca">
+      <span class="visualment-amagat">Cerca als titulars</span>
+      <input id="cerca" type="search" placeholder="Cerqueu per paraula: Rodalia, 3Cat, CUP, oficialitat…" autocomplete="off">
+    </label>
+    <div class="anys" role="group" aria-label="Filtra per any">
+      <button type="button" class="any" data-any="" aria-pressed="true">Tots</button>
+      {%- for g in anys %}
+      <button type="button" class="any" data-any="{{ g.name }}" aria-pressed="false">{{ g.name }}</button>
+      {%- endfor %}
+    </div>
+    <p id="comptador" class="comptador" aria-live="polite"></p>
+  </div>
+
+  {%- for g in anys %}
+  <section class="arxiu__any" data-any="{{ g.name }}">
+    <h2 class="arxiu__any-titol">{{ g.name }} <span>{{ g.items.size }}</span></h2>
+    <ol class="llista-articles">
+      {%- for a in g.items %}
+      <li data-text="{{ a.titol | downcase | escape }} {{ a.entradeta | downcase | escape }}">
+        <a href="{{ a.url }}" target="_blank" rel="noopener">
+          <time datetime="{{ a.data }}">{% include data.html d=a.data curta=true %}</time>
+          <span class="llista-articles__titol">{{ a.titol }}</span>
+          <span class="llista-articles__fletxa" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+  <p id="cap-resultat" class="cap-resultat" hidden>Cap article no coincideix amb la cerca.</p>
+</section>
