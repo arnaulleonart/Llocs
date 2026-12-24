@@ -4,8 +4,8 @@ La web s'actualitza de tres maneres. No cal saber programar per a cap.
 
 ## 1. El que passa sol (no cal fer res)
 
-**Ara mateix està aturat.** Quan s'activi la publicació, cada dia GitHub llegirà la vostra pàgina d'autor de VilaWeb i afegeix els
-i afegirà els articles nous a **l'arxiu** i a la llista de **darrers articles** de la portada.
+**Ara mateix està aturat.** Quan s'activi la publicació, cada dia GitHub llegirà
+la vostra pàgina d'autor de VilaWeb i afegirà els articles nous a **l'arxiu** i a la llista de **darrers articles** de la portada.
 
 ## 2. Demanar-ho a Claude (la manera més fàcil)
 
