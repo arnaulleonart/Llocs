@@ -20,7 +20,7 @@ GitHub Actions (`.github/workflows/publica.yml`). Tot en català.
   Reviseu després la cita i el càrrec: el script els dedueix del titular.
 - Gèneres en ús: Reportatge, Investigació, Dades, Anàlisi, Crònica, Exclusiva.
 - Prova local: `jekyll serve` (cal la gem `github-pages`) i obriu http://localhost:4000/.
-- Publicar: els canvis a la branca `main` es publiquen sols.
+- Publicar: ara mateix la publicació està aturada i només s'executa a mà (Actions > Publica la web > Run workflow). Vegeu els comentaris de `.github/workflows/publica.yml` per reactivar-la.
 
 ## Estil
 - Sobri i editorial. Tipografies Newsreader (serif) i Inter (sans), allotjades a `assets/fonts`.
